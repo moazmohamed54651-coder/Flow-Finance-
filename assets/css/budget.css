@@ -1179,7 +1179,7 @@ select option {
   inset: 0;
   background: rgba(0, 0, 0, 0.45);
   backdrop-filter: blur(3px);
-  z-index: 199;
+  z-index: 99;
   opacity: 0;
   transition: opacity 0.3s ease;
 }
